@@ -1,18 +1,11 @@
-data/
-__pycache__/
-*.pyc
-*.sqlite3*
+node_modules/
 .env
-.env.*
+.env.local
+.env.*.local
 *.log
+npm-debug.log*
 .DS_Store
 .vscode/
 .idea/
-
-# .env namunasi repoda qoladi
-!.env.example
-
-# Mahalliy vosita sozlamalari
-.claude/
 dist/
-.pytest_cache/
+build/
